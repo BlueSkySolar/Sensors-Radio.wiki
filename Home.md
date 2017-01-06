@@ -13,10 +13,10 @@ Header file used is
 `````#include <stdint.h>`````
 
 
-`````typedef uint8_t BYTE;`````
-`````typedef uint16_t WORD;`````
-`````typedef uint32_t DWORD;`````
-`````typedef uint64_t QWORD;`````
+`````typedef uint8_t BYTE;
+     typedef uint16_t WORD;
+     typedef uint32_t DWORD;
+     typedef uint64_t QWORD;`````
 
 * * * * * BYTE is defined as "b"
 * * * * * Word is defined as "w"
